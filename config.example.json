@@ -1,0 +1,16 @@
+{
+  "upstream_host": "127.0.0.1",
+  "upstream_port": 8080,
+  "listen": "127.0.0.1",
+  "breaker_seconds": 300,
+  "max_queue_depth": 64,
+  "heartbeat_seconds": 10,
+  "heartbeat_start_seconds": 15,
+  "upstream_timeout": 1800,
+  "conversation_key": true,
+  "hot_window_seconds": 7,
+  "profiles": {
+    "default": 8210,
+    "example": 8211
+  }
+}
